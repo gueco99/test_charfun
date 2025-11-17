@@ -11,7 +11,7 @@ Autor: Diego Pacheco
 """
 
 import unittest
-from charfun import esPalindromo
+from app.charfun import esPalindromo
 
 
 class TestPalindromos(unittest.TestCase):
